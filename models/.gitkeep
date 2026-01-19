@@ -1,0 +1,4 @@
+# This file keeps the directory in git
+# Copy your trained model files here:
+# - balanced_ocr_model.pth
+# - balanced_ocr_classes.txt

@@ -1,0 +1,36 @@
+# OCR ML Pipeline - Dependencies
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Core ML Framework
+# -----------------
+# PyTorch: Deep learning framework for building and training neural networks
+# - torch: Core tensor operations, autograd, neural network modules
+# - torchvision: Image datasets (EMNIST), transforms, pretrained models
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+# ----------------
+# Pillow (PIL): Image loading, manipulation, drawing
+# - Used for: Loading documents, drawing bounding boxes, resizing characters
+Pillow>=9.0.0
+
+# Numerical Computing
+# -------------------
+# NumPy: Array operations, image array manipulation
+# - Used for: Thresholding, connected component analysis, array conversions
+numpy>=1.21.0
+
+# Optional: Progress Bars
+# -----------------------
+# tqdm: Progress bars for training loops (optional but nice to have)
+# Uncomment if you want progress bars during training
+# tqdm>=4.64.0
+
+# Optional: Jupyter Notebooks
+# ---------------------------
+# For running experiments in notebooks
+# Uncomment if you plan to use Jupyter
+# jupyter>=1.0.0
+# matplotlib>=3.5.0  # For visualizations in notebooks
